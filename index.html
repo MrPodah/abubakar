@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bakari Saidi Poda — Pastry & Bakery Chef</title>
+  <meta name="description" content="Portfolio of Bakari Saidi Poda — Pastry & Bakery Chef. Cakes, pastries, artisan bread, custom orders." />
+
+  <!-- Tailwind (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#fffaf5',
+              100: '#fff0ea',
+              500: '#f97316',
+              700: '#c2410c'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p2c6XQK4y9Xv+H1q3cGf1Zl7Zj6F2fK6sJf6Gq8YqZ1vVqG7p6q5Y2rj2y6kz1e4b9Y1Q0s5g7c8d9f0a1b2cA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS for scroll animations -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <style>
+    /* subtle glass effect for header */
+    .glass { backdrop-filter: blur(6px) saturate(120%); background-color: rgba(255,255,255,0.55); }
+    /* hero overlay gradient */
+    .hero-overlay { background: linear-gradient(135deg, rgba(250, 204, 21, 0.08), rgba(249, 115, 22, 0.06)); }
+    /* nice focus outline */
+    :focus { outline: 3px solid rgba(249,115,22,0.25); outline-offset: 2px; }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-gradient-to-b from-amber-50 to-white">
+
+  <!-- NAV -->
+  <header class="fixed w-full top-0 z-40 glass shadow-md">
+    <div class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-400 to-amber-700 flex items-center justify-center text-white text-lg font-bold shadow">
+          BSP
+        </div>
+        <div>
+          <div class="font-semibold">Bakari Saidi Poda</div>
+          <div class="text-xs text-gray-600">Pastry & Bakery Chef</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="hover:text-amber-600 transition">About</a>
+        <a href="#menu" class="hover:text-amber-600 transition">Menu</a>
+        <a href="#gallery" class="hover:text-amber-600 transition">Gallery</a>
+        <a href="#categories" class="hover:text-amber-600 transition">Categories</a>
+        <a href="#testimonials" class="hover:text-amber-600 transition">Testimonials</a>
+        <a href="#contact" class="bg-amber-500 text-white px-4 py-2 rounded-full shadow hover:scale-105 transform transition">Order / Contact</a>
+      </nav>
+
+      <div class="md:hidden">
+        <button id="btnMobile" aria-label="Open menu" class="p-2 rounded-md focus:ring-2 focus:ring-amber-300">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t bg-white">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#about" class="py-2">About</a>
+        <a href="#menu" class="py-2">Menu</a>
+        <a href="#gallery-categories" class="py-2">Gallery</a>
+        <a href="#categories" class="py-2">Categories</a>
+        <a href="#testimonials" class="py-2">Testimonials</a>
+        <a href="#contact" class="py-2 bg-amber-500 text-white text-center rounded">Order / Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="pt-28">
+    <section class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        <div data-aos="fade-right">
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Bakari Saidi Poda</h1>
+          <p class="mt-3 text-amber-700 font-semibold">Pastry & Bakery Chef</p>
+          <p class="mt-6 text-gray-700 text-lg">Creating delicate pastries, show-stopping celebration cakes, and rustic artisan breads. My work blends classic technique with bold flavour pairings and clean modern presentation.</p>
+
+          <div class="mt-8 flex items-center gap-4">
+            <a href="#contact" class="inline-flex items-center gap-3 bg-amber-500 text-white px-5 py-3 rounded-full shadow-lg hover:scale-105 transform transition"><i class="fa-solid fa-envelope"></i> Order / Enquire</a>
+            <a href="#gallery" class="inline-flex items-center gap-3 border border-amber-300 px-5 py-3 rounded-full hover:bg-amber-50 transition"><i class="fa-solid fa-camera-retro"></i> View Gallery</a>
+          </div>
+
+          <div class="mt-8 flex flex-wrap gap-3 text-sm text-gray-600">
+            <div class="flex items-center gap-2"><i class="fa-solid fa-award text-amber-500"></i> Competition Winner</div>
+            <div class="flex items-center gap-2"><i class="fa-solid fa-clock"></i> 8+ Years’ Experience</div>
+            <div class="flex items-center gap-2"><i class="fa-solid fa-map-marker-alt"></i> Based in Nairobi</div>
+          </div>
+
+        </div>
+
+        <div data-aos="zoom-in" class="relative">
+          <div class="rounded-3xl overflow-hidden shadow-2xl hero-overlay">
+            <picture>
+              <source srcset="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3 1200w" media="(min-width:1024px)">
+              <img src="cakes/c1.jpg" alt="Assorted pastries" class="w-full h-80 object-cover" />
+            </picture>
+          </div>
+
+          <div class="absolute -bottom-6 left-6 bg-white p-4 rounded-2xl shadow-lg w-64">
+            <div class="flex items-center gap-3">
+              <img src="/cakes/c1.jpg" alt="Chef" class="w-12 h-12 rounded-full object-cover" />
+              <div>
+                <div class="font-semibold">Bakari Saidi Poda</div>
+                <div class="text-xs text-gray-500">Head Pastry Chef</div>
+              </div>
+            </div>
+            <div class="mt-3 text-sm text-gray-600">Specialty: French pastries, celebration cakes, artisan sourdough.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+        <div class="lg:col-span-2" data-aos="fade-up">
+          <h2 class="text-2xl font-bold">About</h2>
+          <p class="mt-4 text-gray-700">I'm <strong>Bakari Saidi Poda</strong>, a pastry and bakery chef with an obsession for texture, precision and flavour. I trained in classic pastry techniques and later expanded into artisan breads and contemporary plated desserts. I love using seasonal produce and techniques that balance beauty with taste.</p>
+
+          <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-4 bg-white rounded-lg shadow">
+              <div class="font-semibold">Core Skills</div>
+              <ul class="mt-2 text-sm text-gray-600 list-disc list-inside">
+                <li>Lamination (croissants & puff)</li>
+                <li>Chocolate tempering & work</li>
+                <li>Artisan sourdough & levain</li>
+                <li>Cake design & sculpting</li>
+              </ul>
+            </div>
+
+            <div class="p-4 bg-white rounded-lg shadow">
+              <div class="font-semibold">Kitchen & Management</div>
+              <ul class="mt-2 text-sm text-gray-600 list-disc list-inside">
+                <li>Production planning</li>
+                <li>Costing & portion control</li>
+                <li>HACCP & food safety</li>
+                <li>Team training</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-6 flex gap-4">
+            <a class="inline-flex items-center gap-2 bg-amber-50 border border-amber-200 px-4 py-2 rounded shadow-sm" href="#menu"><i class="fa-solid fa-bowl-food"></i> Sample Menu</a>
+            <a class="inline-flex items-center gap-2 bg-white border px-4 py-2 rounded shadow-sm" href="#gallery"><i class="fa-solid fa-image"></i> View Gallery</a>
+          </div>
+        </div>
+
+        <aside data-aos="fade-left" class="p-6 bg-white rounded-2xl shadow">
+          <div class="font-semibold mb-2">Quick Facts</div>
+          <ul class="text-sm text-gray-600 space-y-2">
+            <li><i class="fa-solid fa-calendar-days text-amber-500 mr-2"></i> 8+ years in kitchens</li>
+            <li><i class="fa-solid fa-trophy text-amber-500 mr-2"></i> 3x Regional competition winner</li>
+            <li><i class="fa-solid fa-certificate text-amber-500 mr-2"></i> Certified Pastry Chef</li>
+            <li><i class="fa-solid fa-user-gear text-amber-500 mr-2"></i> Trains junior pastry teams</li>
+          </ul>
+
+          <div class="mt-6">
+            <a href="#contact" class="block text-center bg-amber-500 text-white px-4 py-2 rounded">Book a tasting</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- MENU / PRICING -->
+    <section id="menu" class="max-w-6xl mx-auto px-6 py-12" data-aos="fade-up">
+      <h2 class="text-2xl font-bold">Sample Menu & Pricing</h2>
+      <p class="mt-2 text-gray-600">A few favourites and indicative prices — custom quotes available for events & weddings.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6 bg-white rounded-lg shadow">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-bread-slice fa-2x text-amber-500"></i>
+            <div>
+              <div class="font-semibold">Artisan Breads</div>
+              <div class="text-sm text-gray-500">Sourdough loaves, ciabatta & fougasse</div>
+            </div>
+          </div>
+          <div class="mt-4 text-sm text-gray-600">From KES 550 per loaf</div>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-cake-candles fa-2x text-amber-500"></i>
+            <div>
+              <div class="font-semibold">Celebration Cakes</div>
+              <div class="text-sm text-gray-500">Custom designs — buttercream, fondant & sculpted</div>
+            </div>
+          </div>
+          <div class="mt-4 text-sm text-gray-600">From KES 6,000 (6" basic)</div>
+        </div>
+
+        <div class="p-6 bg-white rounded-lg shadow">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-cookie fa-2x text-amber-500"></i>
+            <div>
+              <div class="font-semibold">Pastries & Boxes</div>
+              <div class="text-sm text-gray-500">Assorted viennoiserie, cookies & mini pastries</div>
+            </div>
+          </div>
+          <div class="mt-4 text-sm text-gray-600">Boxes from KES 1,200</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-2xl font-bold" data-aos="fade-up">Gallery</h2>
+      <p class="mt-2 text-gray-600">Click an image to enlarge — high quality photos show technique and finish.</p>
+
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- gallery items with data attributes for lightbox -->
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1548946526-f69e2424cf45?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1548946526-f69e2424cf45?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Layered cake" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Layered Celebration Cake</div>
+            <div class="text-sm text-gray-500">Vanilla & passionfruit filling</div>
+          </div>
+        </div>
+
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Croissants" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Croissants & Pain au Chocolat</div>
+            <div class="text-sm text-gray-500">Perfect lamination & flaky layers</div>
+          </div>
+        </div>
+
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1541599540903-216a46ca1a6b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1a6b?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Artisan bread" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Sourdough Loaves</div>
+            <div class="text-sm text-gray-500">Open crumb & crisp crust</div>
+          </div>
+        </div>
+
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1545834693-efb6b1f4c3d7?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1545834693-efb6b1f4c3d7?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Pastry assortment" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Assorted Pastries</div>
+            <div class="text-sm text-gray-500">Small batch, seasonal flavours</div>
+          </div>
+        </div>
+
+        <!-- repeat a few more -->
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1526318472351-c75fcf07017b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1526318472351-c75fcf07017b?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Decorated cake" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Wedding Cake</div>
+            <div class="text-sm text-gray-500">Elegant sugar florals</div>
+          </div>
+        </div>
+
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Dessert plate" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Plated Dessert</div>
+            <div class="text-sm text-gray-500">Contemporary fine-dining desserts</div>
+          </div>
+        </div>
+
+        <div class="group rounded-lg overflow-hidden shadow-lg cursor-pointer" data-src="https://images.unsplash.com/photo-1499638270935-6b0a5bfa4f4f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1499638270935-6b0a5bfa4f4f?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Cookies" class="w-full h-48 object-cover transform group-hover:scale-105 transition" />
+          <div class="p-3 bg-white">
+            <div class="font-semibold">Cookies & Treats</div>
+            <div class="text-sm text-gray-500">Perfectly baked every time</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50 p-6">
+      <div class="max-w-4xl w-full">
+        <button id="closeLightbox" class="text-white mb-4 float-right text-2xl"><i class="fa-solid fa-xmark"></i></button>
+        <img id="lightboxImg" src="" alt="Enlarged" class="w-full rounded-lg shadow-lg" />
+        <div id="lightboxCaption" class="mt-3 text-white text-sm"></div>
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="max-w-6xl mx-auto px-6 py-12 bg-amber-50 rounded-lg" data-aos="fade-up">
+      <h2 class="text-2xl font-bold">Testimonials</h2>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="p-4 bg-white rounded shadow">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-quote-left text-amber-400"></i>
+            <div class="font-semibold">Corporate Client</div>
+          </div>
+          <p class="mt-3 text-sm text-gray-600">"Bakari delivered beautiful pastries for our event — reliable, professional and the flavours were incredible."</p>
+        </div>
+
+        <div class="p-4 bg-white rounded shadow">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-quote-left text-amber-400"></i>
+            <div class="font-semibold">Wedding Client</div>
+          </div>
+          <p class="mt-3 text-sm text-gray-600">"Our wedding cake was more than we imagined — impeccable detail and delicious cake."</p>
+        </div>
+
+        <div class="p-4 bg-white rounded shadow">
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-quote-left text-amber-400"></i>
+            <div class="font-semibold">Cafe Owner</div>
+          </div>
+          <p class="mt-3 text-sm text-gray-600">"Consistent quality and excellent production planning — a great partner for wholesale."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-2xl font-bold">Contact & Orders</h2>
+      <p class="mt-2 text-gray-600">Get in touch for custom cakes, wholesale orders or private classes.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div data-aos="fade-right" class="p-6 bg-white rounded-lg shadow">
+          <div class="font-semibold">Contact Details</div>
+          <div class="mt-4 text-sm text-gray-600 space-y-2">
+            <div><i class="fa-solid fa-phone text-amber-500 mr-2"></i> <a href="tel:+254700000000">+254 700 000 000</a></div>
+            <div><i class="fa-solid fa-envelope text-amber-500 mr-2"></i> <a href="mailto:bakari@example.com">bakari@example.com</a></div>
+            <div><i class="fa-solid fa-map-marker-alt text-amber-500 mr-2"></i> Nairobi, Kenya</div>
+            <div><i class="fa-brands fa-instagram text-amber-500 mr-2"></i> <a href="#">@bakari.poda</a></div>
+          </div>
+
+          <div class="mt-6">
+            <div class="font-semibold mb-2">Ordering Process (quick)</div>
+            <ol class="text-sm text-gray-600 list-decimal list-inside space-y-2">
+              <li>Send enquiry with date & brief</li>
+              <li>Schedule tasting (if required)</li>
+              <li>Confirm design & pay deposit</li>
+              <li>Collect or arrange delivery</li>
+            </ol>
+          </div>
+        </div>
+
+        <form id="contactForm" data-aos="fade-left" class="p-6 bg-white rounded-lg shadow space-y-4">
+          <div>
+            <label class="text-sm font-medium">Name</label>
+            <input required name="name" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" />
+          </div>
+          <div>
+            <label class="text-sm font-medium">Email</label>
+            <input required type="email" name="email" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm px-3 py-2" />
+          </div>
+          <div>
+            <label class="text-sm font-medium">Message / Order Brief</label>
+            <textarea required name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-200 shadow-sm px-3 py-2"></textarea>
+          </div>
+          <div class="flex items-center gap-3">
+            <button type="submit" class="bg-amber-500 text-white px-4 py-2 rounded">Send enquiry</button>
+            <button type="button" id="btnClear" class="px-4 py-2 border rounded">Clear</button>
+          </div>
+          <div id="formMsg" class="text-sm text-green-600 hidden">Thank you! Your message has been received.</div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="mt-12 border-t bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="text-sm text-gray-600">© <strong>Bakari Saidi Poda</strong> — Pastry & Bakery Chef</div>
+        <div class="flex items-center gap-4 text-gray-600">
+          <a href="#" class="hover:text-amber-600"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-amber-600"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:text-amber-600"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+    <!-- GALLERY CATEGORIES: Dedicated page/section for categorized images -->
+    <section id="categories" class="max-w-6xl mx-auto px-6 py-16 bg-gradient-to-b from-white to-amber-50 rounded-lg mt-12" data-aos="fade-up">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div>
+          <h2 class="text-3xl font-bold">Gallery Categories</h2>
+          <p class="mt-2 text-gray-600">Filter Bakari's work by type — Cakes, Pastries, Bread, Wedding & Desserts. Click a category to view only those items, or click an image to enlarge.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 items-center">
+          <button class="filter-btn active px-4 py-2 rounded-full shadow bg-amber-500 text-white text-sm" data-filter="all">All</button>
+          <button class="filter-btn px-4 py-2 rounded-full shadow bg-white border text-sm" data-filter="cakes"><a href="Cakes-gallery.html">Cakes</a></button>
+          <button class="filter-btn px-4 py-2 rounded-full shadow bg-white border text-sm" data-filter="pastries"><a href="Pastries-Gallery.html">Pastries</a></button>
+          <button class="filter-btn px-4 py-2 rounded-full shadow bg-white border text-sm" data-filter="bread"><a href="Breads-gallery.html">Bread</a></button>
+          <button class="filter-btn px-4 py-2 rounded-full shadow bg-white border text-sm" data-filter="wedding">Wedding</button>
+          <button class="filter-btn px-4 py-2 rounded-full shadow bg-white border text-sm" data-filter="desserts">Desserts</button>
+        </div>
+      </div>
+
+      <div class="mt-8">
+        <!-- masonry-like responsive grid -->
+        <div id="catGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- item -->
+          <div class="cat-item rounded-lg overflow-hidden shadow-lg transform transition hover:scale-105" data-category="cakes" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1529612700005-9f53e3b4b3d8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Naked Cake" class="w-full h-56 object-cover" />
+            <div class="p-3 bg-white">
+              <div class="font-semibold">Naked Celebration Cake</div>
+              <div class="text-sm text-gray-500">Rustic buttercream finish</div>
+            </div>
+          </div>
+
+          <div class="cat-item rounded-lg overflow-hidden shadow-lg transform transition hover:scale-105" data-category="pastries" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Assorted Pastries" class="w-full h-56 object-cover" />
+            <div class="p-3 bg-white">
+              <div class="font-semibold">Seasonal Pastry Box</div>
+              <div class="text-sm text-gray-500">Selection of viennoiserie & tarts</div>
+            </div>
+          </div>
+
+          <div class="cat-item rounded-lg overflow-hidden shadow-lg transform transition hover:scale-105" data-category="bread" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1a6b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Sourdough" class="w-full h-56 object-cover" />
+            <div class="p-3 bg-white">
+              <div class="font-semibold">Country Sourdough</div>
+              <div class="text-sm text-gray-500">Open crumb & crisp crust</div>
+            </div>
+          </div>
+
+          <div class="cat-item rounded-lg overflow-hidden shadow-lg transform transition hover:scale-105" data-category="wedding" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1526318472351-c75fcf07017b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Wedding Cake" class="w-full h-56 object-cover" />
+            <div class="p-3 bg-white">
+              <div class="font-semibold">Elegant Wedding Cake</div>
+              <div class="text-sm text-gray-500">Sugar florals & delicate detailing</div>
+            </div>
+          </div>
+
+          <div class="cat-item rounded-lg overflow-hidden shadow-lg transform transition hover:scale-105" data-category="desserts" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1499638270935-6b0a5bfa4f4f?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Plated Dessert" class="w-full h-56 object-cover" />
+            <div class="p-3 bg-white">
+              <div class="font-semibold">Plated Dessert</div>
+              <div class="text-sm text-gray-500">Modern fine-dining composition</div>
+            </div>
+          </div>
+
+          <div class="cat-item rounded-lg overflow-hidden shadow-lg transform transition hover:scale-105" data-category="cakes" onclick="openLightbox(this)">
+            <img src="https://images.unsplash.com/photo-1521305916504-4a1121188589?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Layered Cake" class="w-full h-56 object-cover" />
+            <div class="p-3 bg-white">
+              <div class="font-semibold">Layered Flavour Cake</div>
+              <div class="text-sm text-gray-500">Vanilla sponge, passionfruit curd</div>
+            </div>
+          </div>
+
+          <!-- more items can be added here following the same structure -->
+        </div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="#gallery" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white border shadow hover:scale-105 transition"><i class="fa-solid fa-arrow-left"></i> Back to full gallery</a>
+      </div>
+    </section>
+
+    <!-- updated LIGHTBOX to support captions & category -->
+    <!-- existing lightbox element is reused; ensure it closes properly before scripts -->
+
+
+
+  <!-- scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, once: true });
+
+    // mobile menu
+    const btnMobile = document.getElementById('btnMobile');
+    const mobileMenu = document.getElementById('mobileMenu');
+    btnMobile.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+      const icon = btnMobile.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-xmark');
+    });
+
+    // Lightbox
+    function openLightbox(el) {
+      const src = el.getAttribute('data-src');
+      const caption = el.querySelector('.p-3 .font-semibold')?.innerText || '';
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').innerText = caption;
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.getElementById('lightbox').classList.add('flex');
+    }
+    document.getElementById('closeLightbox').addEventListener('click', () => {
+      document.getElementById('lightbox').classList.add('hidden');
+      document.getElementById('lightbox').classList.remove('flex');
+    });
+    document.getElementById('lightbox').addEventListener('click', (e) => {
+      if (e.target.id === 'lightbox') {
+        document.getElementById('lightbox').classList.add('hidden');
+        document.getElementById('lightbox').classList.remove('flex');
+      }
+    });
+
+
+    
+
+
+
+    // Simple contact form handler (client-side only)
+    /* === WhatsApp enquiry sender for #contactForm ===
+   Replace WA_PHONE with your number in international format (country code + phone, no + or spaces).
+   Example for Kenya: 254712345678
+*/
+(function(){
+  const WA_PHONE = '254768648211'; // <<-- REPLACE this with your WhatsApp number (no +, no spaces)
+  const contactForm = document.getElementById('contactForm');
+  const formMsg = document.getElementById('formMsg');
+  const btnClear = document.getElementById('btnClear');
+
+  if(!contactForm){
+    console.warn('contactForm not found on page.');
+    return;
+  }
+
+  // Helper: sanitize + encode a line for WhatsApp text
+  function encLine(label, value){
+    const v = (value || '').toString().trim();
+    if(!v) return '';
+    // Use simple human-friendly lines; double newline between blocks
+    return `${label}: ${v}\n`;
+  }
+
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const formData = new FormData(contactForm);
+    const name = formData.get('name') || '';
+    const email = formData.get('email') || '';
+    const message = formData.get('message') || '';
+    // optional: you might add date, phone, size fields to the form and include them here.
+
+    // Build message — short, readable
+    let text = '';
+    text += encLine('Name', name);
+    text += encLine('Email', email);
+    text += '\n'; // small separation
+    text += encLine('Order / Message', message);
+    text += '\n';
+    text += encLine('Source', 'Website enquiry (Bakari Saidi Poda)');
+
+    // Trim and encode
+    const trimmed = text.trim();
+    const encoded = encodeURIComponent(trimmed);
+
+    // Build wa.me URL (works with WhatsApp Web and mobile)
+    const waUrl = `https://wa.me/${WA_PHONE}?text=${encoded}`;
+
+    // Try open in new tab/window
+    const win = window.open(waUrl, '_blank');
+    if(win){
+      // Success — show temporary confirmation and clear form
+      formMsg.textContent = 'Opening WhatsApp...';
+      formMsg.classList.remove('hidden');
+      formMsg.classList.remove('text-green-600');
+      formMsg.classList.add('text-amber-600');
+      contactForm.reset();
+      setTimeout(()=> {
+        formMsg.classList.add('hidden');
+      }, 5000);
+    } else {
+      // Popup blocked or failed — fallback: copy message to clipboard and show WA URL
+      navigator.clipboard?.writeText(trimmed).then(()=>{
+        formMsg.innerHTML = 'Could not open WhatsApp automatically — message copied to clipboard. <a href="' + waUrl + '" target="_blank" rel="noopener" class="underline">Open WhatsApp</a>';
+        formMsg.classList.remove('hidden');
+        formMsg.classList.remove('text-green-600');
+        formMsg.classList.add('text-amber-600');
+      }).catch(()=>{
+        // Last fallback — show link only
+        formMsg.innerHTML = 'Please <a href="' + waUrl + '" target="_blank" rel="noopener" class="underline">click here to message on WhatsApp</a>.';
+        formMsg.classList.remove('hidden');
+        formMsg.classList.remove('text-green-600');
+        formMsg.classList.add('text-amber-600');
+      });
+    }
+  });
+
+  // clear button behaviour (already present in your markup)
+  if(btnClear){
+    btnClear.addEventListener('click', ()=> {
+      contactForm.reset();
+      formMsg.classList.add('hidden');
+    });
+  }
+})();
+
+    document.getElementById('btnClear').addEventListener('click', ()=> contactForm.reset());
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

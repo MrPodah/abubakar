@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pastries — Bakari Saidi Poda Gallery</title>
+  <meta name="description" content="Pastries gallery for Bakari Saidi Poda — croissants, tarts, macarons and plated pastries." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { brand: { 500: '#f97316' } } } } };
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    body { background: linear-gradient(180deg,#fff 0%, #fffaf0 100%); }
+    .hero { background: linear-gradient(120deg, rgba(249,115,22,0.03), transparent); }
+    :focus { outline: 3px solid rgba(249,115,22,0.18); outline-offset: 3px; }
+  </style>
+</head>
+<body class="antialiased text-gray-900">
+  <header class="hero sticky top-0 z-30 bg-white/80 backdrop-blur-sm border-b">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-400 to-amber-700 text-white flex items-center justify-center font-bold">BSP</div>
+        <div>
+          <div class="font-semibold">Bakari Saidi Poda</div>
+          <div class="text-xs text-gray-500">Pastries Gallery</div>
+        </div>
+      </a>
+      <nav class="flex items-center gap-4">
+        <a href="index.html" class="text-sm">Home</a>
+        <a href="cakes-gallery.html" class="text-sm">Cakes</a>
+        <a href="breads-gallery.html" class="text-sm">Breads</a>
+        <a href="pastries-gallery.html" class="text-sm font-medium text-amber-600">Pastries</a>
+        <a href="#contact" class="ml-4 inline-flex items-center gap-2 bg-amber-500 text-white px-4 py-2 rounded-full text-sm"><i class="fa-solid fa-envelope"></i> Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <section class="text-center mb-8" data-aos="fade-down">
+      <h1 class="text-4xl font-extrabold">Pastries — Flaky & Delicate</h1>
+      <p class="mt-3 text-gray-600">Croissants, tarts, macarons and plated petit fours — focusing on technique, layers and finishing.</p>
+    </section>
+
+    <section id="grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="rounded-2xl overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="fade-up" data-src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+        <img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Croissants">
+        <div class="p-4 bg-white">
+          <h3 class="font-semibold">Classic Croissants</h3>
+          <p class="text-sm text-gray-500">Buttery, flaky with visible lamination</p>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="fade-up" data-src="https://images.unsplash.com/photo-1545834693-efb6b1f4c3d7?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+        <img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1545834693-efb6b1f4c3d7?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Assorted Pastries">
+        <div class="p-4 bg-white">
+          <h3 class="font-semibold">Seasonal Tart Selection</h3>
+          <p class="text-sm text-gray-500">Shortcrust shells with glossy glazes</p>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="fade-up" data-src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+        <img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Macarons">
+        <div class="p-4 bg-white">
+          <h3 class="font-semibold">Assorted Macarons</h3>
+          <p class="text-sm text-gray-500">Crisp shells with ganache & buttercream</p>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="fade-up" data-src="https://images.unsplash.com/photo-1499638270935-6b0a5bfa4f4f?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+        <img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1499638270935-6b0a5bfa4f4f?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Plated Pastry">
+        <div class="p-4 bg-white">
+          <h3 class="font-semibold">Plated Petit Fours</h3>
+          <p class="text-sm text-gray-500">Delicate compositions for tasting menus</p>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="fade-up" data-src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+        <img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Fruit Tart">
+        <div class="p-4 bg-white">
+          <h3 class="font-semibold">Seasonal Fruit Tart</h3>
+          <p class="text-sm text-gray-500">Silky pastry cream and mirror glaze</p>
+        </div>
+      </article>
+
+      <article class="rounded-2xl overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="fade-up" data-src="https://images.unsplash.com/photo-1548946526-f69e2424cf45?q=80&w=1400&auto=format&fit=crop&ixlib=rb-4.0.3" onclick="openLightbox(this)">
+        <img class="w-full h-64 object-cover" src="https://images.unsplash.com/photo-1548946526-f69e2424cf45?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Madeleines">
+        <div class="p-4 bg-white">
+          <h3 class="font-semibold">Classic Madeleines</h3>
+          <p class="text-sm text-gray-500">Buttery shell-shaped tea cakes</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="fixed inset-0 bg-black bg-opacity-75 hidden items-center justify-center z-50 p-6">
+      <div class="max-w-4xl w-full">
+        <button id="close" class="text-white mb-4 float-right text-2xl"><i class="fa-solid fa-xmark"></i></button>
+        <img id="img" src="" alt="" class="w-full rounded-xl shadow-lg" />
+        <div id="caption" class="mt-3 text-white text-sm"></div>
+      </div>
+    </div>
+
+    <footer class="mt-12 text-center text-sm text-gray-600">© Bakari Saidi Poda — Pastries Gallery</footer>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    AOS.init({ duration: 700, once: true });
+    function openLightbox(el){
+      const src = el.getAttribute('data-src');
+      const caption = el.querySelector('h3')?.innerText || '';
+      document.getElementById('img').src = src;
+      document.getElementById('caption').innerText = caption;
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.getElementById('lightbox').classList.add('flex');
+    }
+    document.getElementById('close').addEventListener('click', ()=>{document.getElementById('lightbox').classList.add('hidden');document.getElementById('lightbox').classList.remove('flex');});
+    document.getElementById('lightbox').addEventListener('click', (e)=>{ if(e.target.id==='lightbox') {document.getElementById('lightbox').classList.add('hidden');document.getElementById('lightbox').classList.remove('flex');}});
+  </script>
+</body>
+</html>
